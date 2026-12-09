@@ -68,6 +68,8 @@ p { overflow-wrap: break-word; }
 .project-card__visual { padding: 1.5rem; color: #133d3c; background: #dfefeb; }
 .project-card--notebook .project-card__visual { background: #e9e5f4; color: #453367; }
 .project-card--cashline .project-card__visual { background: #e1eaf7; color: #23477d; }
+.project-card--ledger .project-card__visual { background: #f1e7d6; color: #6a4a2a; }
+.project-card--rag .project-card__visual { background: #e4e8ef; color: #2f3b4f; }
 .project-card__topline { display: flex; justify-content: space-between; font-size: .65rem; }
 .project-card__name { font-size: clamp(1.4rem,2.1vw,1.85rem); font-weight: 600; letter-spacing: -.04em; margin-block: 2.7rem 1.7rem; line-height: 1.15; }
 .project-flow { display: grid; gap: .4rem; list-style: none; counter-reset: step; }
@@ -79,6 +81,7 @@ p { overflow-wrap: break-word; }
 .project-card__body > p:not(.label) { color: var(--gray-700); font-size: .9rem; }
 .project-card__body .project-card__tags { font-size: .7rem !important; margin-block: 1.5rem .75rem; color: var(--gray-500) !important; }
 .project-card__body .text-link { margin-top: auto; align-self: flex-start; }
+.project-card__body > p.project-card__note { margin-top: auto; align-self: flex-start; font-size: .75rem; color: var(--gray-500); }
 details { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; padding-block: 1.25rem; font-weight: 550; }
 details[open] > summary { margin-bottom: .5rem; }

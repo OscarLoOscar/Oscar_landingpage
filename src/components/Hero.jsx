@@ -40,7 +40,7 @@ export default function Hero() {
 
     <section className="intro" aria-labelledby="hero-heading">
       <p className="eyebrow"><span aria-hidden="true">●</span> PORTFOLIO @2026</p>
-      <h1 id="hero-heading">Hello,<br />This is <em>Oscar,</em><span className="roles">A Backend Engineer <span className="role-divider">/</span><br />Analyst Programmer <span className="role-divider">/</span><br />AI Course Instructor.</span></h1>
+      <h1 id="hero-heading">Hello,<br />This is <em>Oscar,</em><span className="roles">A Backend Engineer <span className="role-divider">/</span><br />Product Engineer <span className="role-divider">/</span><br />AI Course Instructor.</span></h1>
       <p className="intro-copy">我識嘅嘢都會係呢把槍射出嚟。<br className="mobile-break" />Click 一下，出一張。</p>
       <div className="actions">
         <button className="shoot primary" id="shoot" type="button" disabled><span>噴出作品</span><span aria-hidden="true">↖</span></button>

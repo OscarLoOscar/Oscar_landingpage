@@ -193,7 +193,7 @@ export default function Courses() {
           <li><span>02</span><h4>分步同 AI 協作</h4><p>拆細任務、補足背景、逐步修改。需要寫程式時，以小幅改動配合 Git、debug 同測試。</p></li>
           <li><span>03</span><h4>查證，再完成</h4><p>對照來源、檢查內容同程式行為，整理可帶走嘅作品、指令或操作步驟。</p></li>
         </ol>
-        <p className="teaching-method__tools">實用班：OpenAI Codex · Google Gemini · Microsoft Copilot<br />Vibe Coding：Cursor · Rules · Skills · MCP</p>
+        <p className="teaching-method__tools">實用班：OpenAI Codex · Claude Code · Google Gemini · Microsoft Copilot<br />Vibe Coding：Cursor · Rules · Skills · MCP</p>
       </div>
 
       <div className="course-tabs" role="tablist" aria-label="課程類別">

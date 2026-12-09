@@ -17,7 +17,9 @@ export default function About() {
             由服務業及團隊管理轉型至軟件工程，習慣先理解人點做事，再決定工具點配合。
           </p>
           <p className="about__copy">
-            以廣東話、英文及普通話溝通。持續參考 Microsoft AI
+            獨立完成兩個由零到交付嘅產品：WhatsApp-first
+            香港中小企會計平台，同 local-first RAG
+            助手。以廣東話、英文及普通話溝通；持續參考 Microsoft AI
             curricula、Anthropic 同 DAIR.AI
             等公開教材自學，將來源查證、私隱、評估同人工驗收帶入實作及教學。
           </p>
@@ -29,26 +31,28 @@ export default function About() {
               <div>
                 <dt>Backend</dt>
                 <dd>
-                  Java · Spring Boot · Python · Django · Microservices · REST
-                  APIs · PyQt5
+                  TypeScript · Node.js · Java · Spring Boot · Python · Django ·
+                  FastAPI · Microservices · REST APIs · PyQt5
                 </dd>
               </div>
               <div>
                 <dt>Frontend & Data</dt>
-                <dd>JavaScript · React · SQL · PostgreSQL · MySQL · Redis</dd>
+                <dd>JavaScript · React · SQL · SQLite · PostgreSQL · MySQL · Redis · Chroma</dd>
               </div>
               <div>
                 <dt>Delivery & Quality</dt>
                 <dd>
-                  AWS EC2／SES · Docker · Git／Git Flow · JUnit 5 · Mockito ·
+                  AWS EC2／SES · Docker · Docker Compose · Nginx · GitHub
+                  Actions · launchd · Git／Git Flow · JUnit 5 · Mockito ·
                   Hamcrest · K6 · SonarQube · reCAPTCHA Enterprise
                 </dd>
               </div>
               <div>
                 <dt>AI Workflows</dt>
                 <dd>
-                  Codex · Cursor · ChatGPT · Gemini · Copilot · Grok Bot · Rules
-                  · Skills · MCP · Obsidian；任務拆解、來源查證及生成結果覆核。
+                  Claude Code · OpenAI Codex · Cursor · ChatGPT · Gemini ·
+                  Copilot · Ollama · RAG · Tesseract OCR · Rules · Skills ·
+                  MCP；任務拆解、來源查證及生成結果覆核。
                 </dd>
               </div>
             </dl>
@@ -57,7 +61,7 @@ export default function About() {
             <summary>學歷與進修</summary>
             <ul className="education-list">
               <li>
-                <strong>BSc (Hons) in Computing · Wrexham University</strong>
+                <strong>BSc (Hons) in Computing · Wrexham University（2026）</strong>
               </li>
               <li>
                 <strong>
@@ -66,9 +70,6 @@ export default function About() {
               </li>
               <li>
                 <strong>SQL for Data Science · UC Davis</strong>
-              </li>
-              <li>
-                <strong>Asana Workflow Specialist</strong>
               </li>
               <li>
                 <strong>其他進修</strong>

@@ -10,13 +10,26 @@ not independently certify them.
 - Codex usage duration is omitted because the supplied CV says both four months
   and one year.
 - Salary expectation and notice period are omitted from the public homepage.
-- At Oscar’s request, the latest About content omits qualification dates; Asana Workflow Specialist
-  retains its name without dates. WSET is omitted.
+- At Oscar’s request, the About content omits qualification dates. The expired
+  Asana Workflow Specialist certificate is removed; WSET is omitted.
 - Personal Codex/Grok workflows are separated from employer achievements.
 - Product visuals are labelled functional flow diagrams, not screenshots.
 - Prompt Atlas counts are omitted to avoid publishing a potentially stale count.
 - Existing logistics curriculum, evidence caveats and downloadable practice pack
   are preserved. No new price, scarcity, testimonial or guarantee is introduced.
+
+## 2026-12-09 update — product focus
+
+- Added the two solo-built products from the supplied CV v3: a WhatsApp-first
+  Hong Kong SME accounting platform (private; product name and repository not
+  published) and a local-first RAG assistant (links to the public ai-server repo).
+- The accounting platform is described by capability and test count only; no
+  customers, revenue or production claims.
+- Product cards remain functional-flow diagrams, not screenshots.
+- Skills and education refreshed from CV v3: TypeScript, Node.js, FastAPI,
+  SQLite, Chroma, Ollama, RAG, Docker Compose, Nginx, GitHub Actions and
+  launchd; BSc dated 2026; expired Asana certificate removed.
+- LinkedIn added to the footer.
 
 ## Internal proof bank
 
@@ -32,13 +45,15 @@ These IDs are internal editorial references; they are not displayed on the page.
 | PB-06 | Cashline | Existing GitHub link; teaching demonstration, not a customer outcome |
 | PB-07 | 1,488 summaries / 286 adverts | Supplied CV; personal Codex-assisted research, not autonomous hiring or placement results |
 | PB-08 | Logistics case material | Existing CorporateTraining.jsx; preserves simulated/real-case distinctions and limitations |
+| PB-09 | WhatsApp-first HK SME accounting platform | CV v3 plus private repo; ~39k LOC TypeScript/Node.js and 180 tests read from the repository on 2026-12-09; self-reported product, no customer or revenue outcome |
+| PB-10 | local-first RAG assistant | CV v3 plus public repo github.com/OscarLoOscar/ai-server; 34 pytest tests read from the repository on 2026-12-09; public reference build, not a production service |
 
 ## Paragraph sequence
 
-Hero + CTA → scoped outcomes → public projects → teaching problem + three-step
-mechanism → curriculum + formats → professional experience → background → FAQ
-→ Instagram contact CTA. Additional projects, qualifications and formats use native
-disclosures so the main reading path remains short.
+Hero + CTA → scoped outcomes → solo products and public projects → teaching
+problem + three-step mechanism → curriculum + formats → professional experience →
+background → FAQ → Instagram contact CTA. Additional projects, qualifications and
+formats use native disclosures so the main reading path remains short.
 
 ## Verification
 
@@ -49,7 +64,8 @@ disclosures so the main reading path remains short.
 - All six tabs, arrow/Home/End keys, corporate deep links, image viewer paging,
   dismissal and focus restoration checked.
 - CV assertions and external project functionality were not independently audited.
+- Product test counts and LOC were read directly from the repositories on 2026-12-09.
 
-Contact uses Instagram only; email, phone and WhatsApp are omitted.
+Contact uses Instagram and LinkedIn only; email, phone and WhatsApp are omitted.
 
 Release deployment uses the existing main branch /docs GitHub Pages source.

@@ -38,7 +38,13 @@ test("the portfolio provides clear routes, accurate evidence boundaries and work
     assert.match(markup, /功能流程示意/);
     assert.match(markup, /並非學員成效或正式系統準確率/);
     assert.match(markup, /BSc \(Hons\) in Computing · Wrexham University/);
-    assert.match(markup, /Asana Workflow Specialist/);
+    assert.doesNotMatch(markup, /Asana Workflow Specialist/);
+    assert.match(markup, /linkedin.com\/in\/oscar-lo-71a828244/);
+    assert.match(markup, /SME Accounting Platform/);
+    assert.match(markup, /AI Server/);
+    assert.match(markup, /180 個自動化測試/);
+    assert.match(markup, /34 個 pytest 測試/);
+    assert.match(markup, /https:\/\/github.com\/OscarLoOscar\/ai-server/);
     assert.doesNotMatch(markup, /證書預計|2025 年 3 月發出|2026 年 3 月到期|WSET/);
     assert.doesNotMatch(markup, /33,000|1 year|四個月|一年使用|限時|無條件退款/);
     assert.equal((markup.match(/role="tab"/g) || []).length, 6);
