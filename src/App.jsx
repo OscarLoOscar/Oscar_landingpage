@@ -1,7 +1,7 @@
 import Hero from "./components/Hero";
 import Profile from "./components/Profile";
 import Experience from "./components/Experience";
-import Projects from "./components/Projects";
+import Projects, { Resources } from "./components/Projects";
 import Courses from "./components/Courses";
 import About from "./components/About";
 import Footer from "./components/Footer";
@@ -16,10 +16,11 @@ export default function App() {
       </a>
       <Hero />
       <main id="main-content">
-        <Profile />
         <Projects />
-        <Courses />
+        <Profile />
         <Experience />
+        <Courses />
+        <Resources />
         <About />
         <Faq />
         <CourseContactCta />

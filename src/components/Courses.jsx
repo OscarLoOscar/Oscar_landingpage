@@ -43,7 +43,7 @@ const FORMAT_LADDER = [
   {
     meta: "全日",
     title: "實作工作坊",
-    text: "即場做 project、整理 use case、完成 deliverable，適合 Vibe Coding 或數字人廣告。",
+    text: "即場做 project、整理 use case、完成 deliverable，適合 Vibe Coding。",
   },
 ];
 
@@ -53,7 +53,6 @@ const TABS = [
   { id: "primary", label: "小學生", panelId: "panel-primary", tabId: "tab-primary" },
   { id: "secondary", label: "中學生", panelId: "panel-secondary", tabId: "tab-secondary" },
   { id: "adults", label: "大人", panelId: "panel-adults", tabId: "tab-adults" },
-  { id: "digital-human", label: "數字人廣告", panelId: "panel-digital-human", tabId: "tab-digital-human" },
 ];
 
 const PRIMARY_IMAGES = [
@@ -98,6 +97,7 @@ export default function Courses() {
   const [activeTab, setActiveTab] = useState("corporate");
   const [lightbox, setLightbox] = useState(null);
   const panelsRef = useRef(null);
+  const catalogRef = useRef(null);
   const navigatePanel = useRef(false);
 
   useLayoutEffect(() => {
@@ -117,7 +117,11 @@ export default function Courses() {
 
   useEffect(() => {
     const openCorporate = () => {
-      if (window.location.hash.startsWith("#corporate-training")) setActiveTab("corporate");
+      if (window.location.hash.startsWith("#corporate-training")) {
+        catalogRef.current.open = true;
+        setActiveTab("corporate");
+        requestAnimationFrame(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView());
+      }
     };
     openCorporate();
     window.addEventListener("hashchange", openCorporate);
@@ -180,22 +184,24 @@ export default function Courses() {
         <p className="section-lead">
           每次都要重講要求？答案似啱，卻唔知點查？由你手上嘅真實任務出發，練習拆解、協作同覆核。
         </p>
-        <a className="btn-outline logistics-entry" href="#corporate-training" onClick={() => setActiveTab("corporate")}>
+        <a className="btn-outline logistics-entry" href="#corporate-training" onClick={() => { catalogRef.current.open = true; setActiveTab("corporate"); }}>
           企業培訓 · 物流 AI 實戰 · 36 小時 ↓
         </a>
       </div>
 
       <div className="teaching-method section-shell">
         <p className="label">How we learn</p>
-        <h3>三步，建立可以重用嘅方法。</h3>
+        <h3>將交付產品嘅方法，帶入課堂。</h3>
         <ol className="method-grid">
-          <li><span>01</span><h4>講清楚問題</h4><p>由一份文件、一個研究題目，或者一個程式需求開始，定義輸入、限制同完成標準。</p></li>
-          <li><span>02</span><h4>分步同 AI 協作</h4><p>拆細任務、補足背景、逐步修改。需要寫程式時，以小幅改動配合 Git、debug 同測試。</p></li>
-          <li><span>03</span><h4>查證，再完成</h4><p>對照來源、檢查內容同程式行為，整理可帶走嘅作品、指令或操作步驟。</p></li>
+          <li><span>01</span><h4>講清楚問題</h4><p>以會計文件流程為例，拆清楚輸入、規則同人工覆核位置。</p></li>
+          <li><span>02</span><h4>分步同 AI 協作</h4><p>參照產品開發節奏，拆細修改，配合 Git、debug 同測試逐步交付。</p></li>
+          <li><span>03</span><h4>查證，再完成</h4><p>由 RAG 回答追溯來源，練習核對原文、辨認遺漏，再整理可重用嘅成果。</p></li>
         </ol>
         <p className="teaching-method__tools">實用班：OpenAI Codex · Claude Code · Google Gemini · Microsoft Copilot<br />Vibe Coding：Cursor · Rules · Skills · MCP</p>
       </div>
 
+      <details className="course-catalog" ref={catalogRef}>
+        <summary>查看完整課程與安排<span>企業培訓 · Vibe Coding · 學生與成人課程</span></summary>
       <div className="course-tabs" role="tablist" aria-label="課程類別">
         {TABS.map((tab) => (
           <button
@@ -395,48 +401,7 @@ export default function Courses() {
           />
         </article>
 
-        <article
-          className={`course-panel${activeTab === "digital-human" ? " is-active" : ""}`}
-          id="panel-digital-human"
-          role="tabpanel"
-          tabIndex={0}
-          aria-labelledby="tab-digital-human"
-          hidden={activeTab !== "digital-human"}
-        >
-          <div className="course-split course-split--reverse">
-            {/* 圖片來源後補 */}
-            <div className="course-split__visual"></div>
-            <div className="course-split__body">
-              <span className="divider">+</span>
-              <p className="label">AI 短片 · 數字人廣告</p>
-              <span className="divider">+</span>
-              <h3 className="course-split__title">數字人廣告</h3>
-              <span className="divider">+</span>
-              <ul className="course-list">
-                <li>
-                  用{" "}
-                  <a
-                    href="https://jimeng.jianying.com/ai-tool/home?activeTab=short_video"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    即梦 AI
-                  </a>{" "}
-                  一站式創作短片同廣告素材
-                </li>
-                <li>數字人形象、口播腳本、分鏡同短片生成流程</li>
-                <li>由產品賣點到廣告文案：prompt 同鏡頭節奏</li>
-                <li>品牌短片、社交媒體廣告、教學宣傳片實戰</li>
-                <li>輸出、剪輯同發佈：點樣快速交付可用素材</li>
-              </ul>
-              <span className="divider">+</span>
-              <p className="course-audience">
-                <strong>適合：</strong>中小企、教育機構、創作者，想用 AI 做數字人廣告同短片嘅學員。
-              </p>
-              <span className="divider">+</span>
-            </div>
-          </div>
-        </article>
+
       </div>
 
       <details className="course-formats" id="course-formats"><summary>課程形式與時長</summary>
@@ -455,6 +420,8 @@ export default function Courses() {
             </article>
           ))}
         </div>
+      </details>
+
       </details>
 
       <div className="courses__enquiry"><p>唔肯定邊個方向適合？講低你嘅對象、程度同目標。</p><a className="button" href="#course-contact">查詢課程與合作 →</a></div>

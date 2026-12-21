@@ -27,7 +27,7 @@ test("the portfolio provides clear routes, accurate evidence boundaries and work
         assert.ok(existsSync(decodeURI(src.replace("/Oscar_landingpage/", ""))), `Missing image: ${src}`);
       }
     }
-    const order = ["profile", "projects", "courses", "experience", "about", "faq", "course-contact"];
+    const order = ["projects", "profile", "experience", "courses", "resources", "about", "faq", "course-contact"];
     for (let i = 1; i < order.length; i++) {
       assert.ok(markup.indexOf(`id="${order[i - 1]}"`) < markup.indexOf(`id="${order[i]}"`));
     }
@@ -35,23 +35,27 @@ test("the portfolio provides clear routes, accurate evidence boundaries and work
     assert.doesNotMatch(markup, /contact__actions|contact__address|mailto:|wa.me|tel:/);
     assert.match(markup, /InnoTrend Education/);
     assert.match(markup, /個人實作/);
-    assert.match(markup, /功能流程示意/);
+    assert.match(markup, /功能架構示意/);
     assert.match(markup, /並非學員成效或正式系統準確率/);
     assert.match(markup, /BSc \(Hons\) in Computing · Wrexham University/);
     assert.doesNotMatch(markup, /Asana Workflow Specialist/);
     assert.match(markup, /linkedin.com\/in\/oscar-lo-71a828244/);
-    assert.match(markup, /SME Accounting Platform/);
+    assert.match(markup, /WhatsApp-first Accounting/);
     assert.match(markup, /AI Server/);
-    assert.match(markup, /180 個自動化測試/);
-    assert.match(markup, /34 個 pytest 測試/);
+    assert.match(markup, />180<\/strong><span>個自動化測試/);
+    assert.match(markup, />34<\/strong><span>個 pytest 測試/);
     assert.match(markup, /https:\/\/github.com\/OscarLoOscar\/ai-server/);
     assert.doesNotMatch(markup, /證書預計|2025 年 3 月發出|2026 年 3 月到期|WSET/);
     assert.doesNotMatch(markup, /33,000|1 year|四個月|一年使用|限時|無條件退款/);
-    assert.equal((markup.match(/role="tab"/g) || []).length, 6);
-    assert.equal((markup.match(/role="tabpanel"/g) || []).length, 6);
+    assert.equal((markup.match(/role="tab"/g) || []).length, 5);
+    assert.equal((markup.match(/role="tabpanel"/g) || []).length, 5);
     assert.equal((markup.match(/aria-selected="true"/g) || []).length, 1);
     assert.match(markup, /id="corporate-training"/);
     assert.match(markup, /以 36 小時主線展示/);
+    assert.equal((markup.match(/data-value=/g) || []).length, 5);
+    assert.match(markup, /<details class="course-catalog">/);
+    assert.doesNotMatch(markup, /數字人廣告|digital-human/);
+    assert.equal((markup.match(/class="case-decisions"/g) || []).length, 2);
     assert.match(markup, /primary-04.png/);
     assert.match(markup, /vibe_Coding_04.png/);
   } finally {

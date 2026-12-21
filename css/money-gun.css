@@ -122,3 +122,34 @@
 @media (prefers-reduced-motion: reduce) {
   .money-hero *, .money-hero *::before, .money-hero *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Product positioning and navigation scale. */
+.money-hero .logo { font-size: 21px; }
+.money-hero .navigation nav { gap: 22px; }
+.money-hero .navigation nav a { font-size: 15px; }
+.money-hero .talk { font-size: 15px; }
+.money-hero .hero-positioning { font-size: clamp(25px,2.8vw,42px); font-weight: 700; line-height: 1.35; letter-spacing: -.04em; margin: 22px 0 14px; }
+.money-hero .roles { font-size: 13px; line-height: 1.7; margin: 0; max-width: 460px; }
+.money-hero .intro-copy { margin: 14px 0; }
+.money-hero .hero-destinations { display:flex; gap:24px; margin: 20px 0; font-size:14px; }
+.money-hero .hero-case-link { font-weight:700; text-decoration:underline; text-underline-offset:5px; }
+.money-hero .value-overview { position:absolute; right:6%; bottom:85px; width:36%; z-index:11; }
+.money-hero .value-overview p { font-size:12px; color:#666; margin-bottom:12px; }
+.money-hero .value-overview ul { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.money-hero .value-overview li { font-size:12px; border:1px solid #ddd; border-radius:20px; padding:7px 12px; background:#fbfbfde8; }
+@media (max-width:1100px) { .money-hero .navigation nav { gap:14px; } .money-hero .talk { gap:8px; padding:10px; } }
+@media (max-width:900px) { .money-hero .navigation { flex-wrap:wrap; height:115px; } .money-hero .navigation nav { order:3; width:100%; justify-content:center; } .money-hero { min-height:1050px; } .money-hero .intro { padding-top:28px; } .money-hero .gun-stage { top:570px; height:330px; } .money-hero .value-overview { width:88%; right:6%; bottom:60px; } }
+@media (max-width:520px) { .money-hero .logo { font-size:18px; } .money-hero .navigation nav { gap:13px; flex-wrap:wrap; } .money-hero .navigation nav a { font-size:13px; } .money-hero .navigation .talk { font-size:13px; } .money-hero .roles { font-size:12px; } .money-hero .hero-positioning { font-size:27px; margin-top:16px; } .money-hero .gun-stage { top:570px; height:290px; } .money-hero .value-overview li { font-size:11px; padding:6px 9px; } }
+
+/* Keep the introduction legible when cards pass behind it. */
+.money-hero .intro { z-index: 12; background: transparent; }
+.money-hero .intro :is(h1, .hero-positioning, .roles, .intro-copy) { -webkit-text-stroke: 1px #fbfbfd; paint-order: stroke fill; text-shadow: 0 1px 3px #fbfbfdcc; }
+.money-hero .hero-positioning { color: #243b53; }
+.money-hero .roles { color: #414752; }
+.money-hero .intro-copy { color: #606672; }
+.money-hero .hero-destinations { flex-wrap: wrap; gap: 12px; }
+.money-hero .hero-destinations a { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 46px; padding: 10px 18px; border: 1px solid #243b53; border-radius: 100px; color: #243b53; background: #fbfbfd; font-weight: 600; text-decoration: none; }
+.money-hero .hero-destinations .hero-case-link { color: #fff; background: #243b53; }
+.money-hero .hero-destinations a:hover { background: #e9edf1; }
+.money-hero .hero-destinations .hero-case-link:hover { background: #172c40; }
+@media (max-width: 520px) { .money-hero .hero-destinations a { font-size: 12px; padding-inline: 14px; } }

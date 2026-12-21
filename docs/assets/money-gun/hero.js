@@ -24,7 +24,13 @@ export function mountHero(root) {
   const status = root.querySelector("#status");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
+  const VALUES = [...root.querySelectorAll("[data-value]")].map(el => [el.dataset.value, el.dataset.category]);
   const SKILLS = [
+    ...VALUES,
+    ["TypeScript", "BACKEND"], ["Node.js", "BACKEND"], ["FastAPI", "BACKEND"],
+    ["SQLite", "DATABASE"], ["RAG", "RETRIEVAL"], ["Ollama", "LOCAL AI"],
+    ["RBAC", "ACCESS CONTROL"], ["Release Checks", "DELIVERY"],
+    ["會計平台", "PRODUCT · WHATSAPP"], ["AI Server", "PRODUCT · LOCAL RAG"],
     ["Java", "BACKEND"], ["Spring Boot", "BACKEND"], ["Python", "BACKEND"],
     ["Django", "BACKEND"], ["Microservices", "ARCHITECTURE"], ["REST APIs", "BACKEND"],
     ["PyQt5", "DESKTOP"], ["JavaScript", "FRONTEND"], ["React.js", "FRONTEND"],
@@ -51,7 +57,7 @@ export function mountHero(root) {
     ["#c5f04a", "#202811"], ["#74c7fc", "#152333"], ["#ac8bf5", "#251b3b"],
     ["#202020", "#ffffff"], ["#ffffff", "#1c1c1c"]
   ];
-  const OPENING_SKILLS = [0, 2, 24, 32, 39, 8];
+  const OPENING_SKILLS = [0, 1, 2, 3, 4];
   const cards = [];
   let emitted = 0;
   let skillIndex = 0;
@@ -467,6 +473,7 @@ export function mountHero(root) {
       await Promise.all([
         makeGun(),
         document.fonts.load('800 26px "DM Sans"'),
+        document.fonts.load('800 26px "Noto Sans TC"', VALUES.map(value => value[0]).join("")),
         document.fonts.load('400 8px "IBM Plex Mono"')
       ]);
       if (disposed) return;
