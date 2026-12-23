@@ -9,7 +9,7 @@ const PRODUCTS = [
     title: "由一則訊息，走到一本完整帳。",
     summary: "將出單、文件處理同雙式記帳接成一條工作流程。以單人開發者身份，由範圍規劃做到發佈及維護。",
     problem: "報價、單據、付款紀錄分散喺訊息同文件之間。平台將操作入口接到同一套會計資料，支援追溯、核對同結帳。",
-    ownership: "我負責需求拆解、里程碑、TypeScript／Node.js 開發、測試、文件、發佈檢查及上線後維護。",
+    ownership: "我負責需求拆解、里程碑、TypeScript／Node.js 開發、測試、文件、發佈檢查及上線後維護，並追蹤風險與依賴。",
     layers: [
       { name: "WhatsApp 操作入口", detail: "指令路由 · 群組綁定 · 五種角色權限" },
       { name: "文件與會計引擎", detail: "OCR／付款配對 → SQLite 雙式記帳" },
@@ -25,7 +25,7 @@ const PRODUCTS = [
     decisions: [
       ["公司隔離", "每間公司獨立 SQLite 資料庫，配合群組綁定及角色權限，令資料範圍清晰。"],
       ["規則優先", "明確指令由 deterministic router 處理；含糊要求先交 AI，並設預算及 timeout。"],
-      ["可恢復營運", "以期間鎖定保護結帳紀錄，備份配合還原演練，檢查資料能否取回。"],
+      ["可恢復營運", "以期間鎖定保護結帳紀錄，加密 Dropbox 備份配合還原演練，檢查資料能否取回。"],
     ],
     theme: "accounting",
   },
@@ -52,14 +52,14 @@ const PRODUCTS = [
     decisions: [
       ["分開職責", "Django 處理管理台與 key 生命週期；FastAPI 專注檢索、聊天及串流。"],
       ["回答有來源", "檢索後再 rerank，回答附引用，方便使用者對照原文覆核。"],
-      ["限制工具權限", "SQLite／Excel 工具採唯讀操作，配合存取控制及稽核記錄。"],
+      ["限制工具權限", "SQLite／Excel 工具採唯讀操作；API key 支援到期及撤銷、登入鎖定，稽核記錄排除 prompts、文件文字同 secrets。"],
     ],
     theme: "rag",
   },
 ];
 
 const TOOLS = [
-  { name: "Prompt Atlas", type: "Prompt 指令庫", text: "搜尋、分類、來源參考同一鍵複製，方便日常使用同備課。", href: "https://oscarlooscar.github.io/new_prompt-landing-page/", action: "打開指令庫" },
+  { name: "Prompt Atlas", type: "Prompt 指令庫", text: "108 張卡、25 個分類，配合搜尋、來源參考同一鍵複製，方便日常使用同備課。", href: "https://oscarlooscar.github.io/new_prompt-landing-page/", action: "打開指令庫" },
   { name: "Gemini Notebook", type: "Prompt Studio", text: "將 brief、受眾同敘事架構，整理成內容大綱與簡報視覺指令。", href: "https://oscarlooscar.github.io/GoogleNotebookHTML/", action: "打開工具" },
   { name: "Cashline", type: "Vibe Coding 教學示範", text: "由需求規格建立 React 記帳工具，包含支出管理、篩選、圖表同本機示範模式。", href: "https://github.com/OscarLoOscar/vibe_coding_example", action: "查看示範原始碼" },
 ];
@@ -83,6 +83,17 @@ export function Resources() {
             </article>
           ))}
         </div>
+        <article className="migration-case" aria-labelledby="migration-heading">
+          <p className="label">Additional engineering work · Next.js · React 19 · TypeScript · SQLite</p>
+          <h3 id="migration-heading">aaronwai.com：由 WordPress 遷移到自主管理。</h3>
+          <p>將 120 篇文章、24 個頁面重建為 Next.js App Router 網站，配合本機 SQLite CMS 同媒體服務，移除執行時對 WordPress 嘅依賴。</p>
+          <dl>
+            <div><dt>內容與後台</dt><dd>文章、頁面、修訂、媒體、留言、用戶、選單與分類，連同 widgets 及設定一併管理。</dd></div>
+            <div><dt>安全強化</dt><dd>CSP／安全標頭、sanitize-html 白名單、SQLite rate limiting、上傳檔案格式驗證，以及稽核記錄與 email alerts。</dd></div>
+            <div><dt>交付與營運</dt><dd>Stripe Checkout 與 webhook 簽章驗證、SMTP／Resend、sitemap／feeds，以及 SQLite 同上傳檔案自動備份。</dd></div>
+          </dl>
+          <a className="text-link" href="https://github.com/OscarLoOscar/aaronwai" target="_blank" rel="noopener noreferrer">查看遷移專案原始碼 ↗</a>
+        </article>
         <details className="more-projects">
           <summary>更多工程專案與個人 AI 實作</summary>
           <div className="practice-grid">
@@ -113,7 +124,7 @@ export function Resources() {
               <p className="label">Django · E-commerce</p>
               <h3>個人電商網站專案</h3>
               <p>將後端開發應用到完整電商網站專案。</p>
-              <a className="text-link" href="https://sally-sells.com" target="_blank" rel="noopener noreferrer">查看網站 ↗</a>
+              <a className="text-link" href="https://github.com/OscarLoOscar/django_ecommerce" target="_blank" rel="noopener noreferrer">查看原始碼 ↗</a>
             </article>
           </div>
         </details>

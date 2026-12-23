@@ -54,7 +54,7 @@ export default function Hero() {
         <h1 id="hero-heading">Hello,<br />This is <em>Oscar.</em></h1>
         <p className="hero-positioning">由需求到上線，<br />產品由我親自交付。</p>
         <p className="roles">Backend Engineer · Product Engineer · AI Course Instructor</p>
-        <p className="intro-copy">我負責需求、後端、部署與持續維護，<br className="desktop-break" />亦將實作經驗帶入 AI 教學。</p>
+        <p className="intro-copy">我負責需求、里程碑、後端與上線維護，<br className="desktop-break" />亦將實作經驗帶入 AI 教學。</p>
         <div className="hero-destinations">
           <a className="hero-case-link" href="#projects">查看產品案例 <span aria-hidden="true">↓</span></a>
           <a href="#courses">了解 AI 培訓 <span aria-hidden="true">↗</span></a>

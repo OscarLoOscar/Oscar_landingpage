@@ -27,6 +27,9 @@ export function mountHero(root) {
   const VALUES = [...root.querySelectorAll("[data-value]")].map(el => [el.dataset.value, el.dataset.category]);
   const SKILLS = [
     ...VALUES,
+    ["里程碑規劃", "PROJECT DELIVERY"], ["風險追蹤", "PROJECT MANAGEMENT"],
+    ["課程統籌", "PROGRAMME DELIVERY"], ["Next.js", "APP ROUTER"],
+    ["安全強化", "OWASP MITIGATIONS"], ["aaronwai.com", "PROJECT · MIGRATION"],
     ["TypeScript", "BACKEND"], ["Node.js", "BACKEND"], ["FastAPI", "BACKEND"],
     ["SQLite", "DATABASE"], ["RAG", "RETRIEVAL"], ["Ollama", "LOCAL AI"],
     ["RBAC", "ACCESS CONTROL"], ["Release Checks", "DELIVERY"],

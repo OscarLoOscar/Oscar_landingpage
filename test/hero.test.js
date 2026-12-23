@@ -56,6 +56,11 @@ test("the portfolio provides clear routes, accurate evidence boundaries and work
     assert.match(markup, /<details class="course-catalog">/);
     assert.doesNotMatch(markup, /數字人廣告|digital-human/);
     assert.equal((markup.match(/class="case-decisions"/g) || []).length, 2);
+    assert.match(markup, /https:\/\/github.com\/OscarLoOscar\/aaronwai/);
+    assert.match(markup, /120 篇文章、24 個頁面/);
+    assert.match(markup, /HKTDC 三個平台：eMP 2.0、EOP 同 MyHKTDC/);
+    assert.match(markup, /Project Management/);
+    assert.match(markup, /Security &amp; Domain/);
     assert.match(markup, /primary-04.png/);
     assert.match(markup, /vibe_Coding_04.png/);
   } finally {

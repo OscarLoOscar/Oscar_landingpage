@@ -182,7 +182,7 @@ export default function Courses() {
         </h2>
         <span className="divider">+</span>
         <p className="section-lead">
-          每次都要重講要求？答案似啱，卻唔知點查？由你手上嘅真實任務出發，練習拆解、協作同覆核。
+          由你手上嘅真實任務出發，練習拆解、協作同覆核。企業及學校課程由需求界定、模組編排到班組排程一併規劃，再按參加者回饋調整。
         </p>
         <a className="btn-outline logistics-entry" href="#corporate-training" onClick={() => { catalogRef.current.open = true; setActiveTab("corporate"); }}>
           企業培訓 · 物流 AI 實戰 · 36 小時 ↓

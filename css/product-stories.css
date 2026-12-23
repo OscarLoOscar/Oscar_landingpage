@@ -65,3 +65,11 @@
 .case-test-count small { display:block; font-size:10px; color:#777; margin-top:8px; }
 .course-catalog summary span { font-size:12px; color:#777; }
 @media(max-width:768px) { .case-decisions dl { grid-template-columns:1fr; } .course-catalog summary { flex-wrap:wrap; gap:12px; } }
+
+.migration-case { margin-top: 2rem; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid #ddd; border-radius: 24px; background: #fff; }
+.migration-case h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); line-height: 1.4; margin: 1rem 0; }
+.migration-case > p:not(.label), .migration-case dd { color: #606672; line-height: 1.8; }
+.migration-case dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 1.5rem 0; }
+.migration-case dt { font-weight: 600; margin-bottom: .5rem; }
+.migration-case dd { margin: 0; font-size: 14px; }
+@media(max-width: 768px) { .migration-case dl { grid-template-columns: 1fr; } }

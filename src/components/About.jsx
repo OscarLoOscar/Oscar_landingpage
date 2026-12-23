@@ -29,6 +29,14 @@ export default function About() {
             <summary>技術與 AI 工作方法</summary>
             <dl className="skills-list">
               <div>
+                <dt>Project Management</dt>
+                <dd>範圍與里程碑 · 風險及問題追蹤 · 持份者溝通 · 文件與交付 · 課程及班組排程 · 資源與排更規劃</dd>
+              </div>
+              <div>
+                <dt>Security & Domain</dt>
+                <dd>OWASP Top 10 防護 · CSP／安全標頭 · 輸入清理 · Rate limiting · 安全檔案上傳 · 稽核記錄與提示；多租戶架構、RBAC 同雙式記帳。</dd>
+              </div>
+              <div>
                 <dt>Backend</dt>
                 <dd>
                   TypeScript · Node.js · Java · Spring Boot · Python · Django ·
@@ -37,7 +45,7 @@ export default function About() {
               </div>
               <div>
                 <dt>Frontend & Data</dt>
-                <dd>JavaScript · React · SQL · SQLite · PostgreSQL · MySQL · Redis · Chroma</dd>
+                <dd>JavaScript · React · Next.js App Router · SQL · SQLite · PostgreSQL · MySQL · Redis · Chroma</dd>
               </div>
               <div>
                 <dt>Delivery & Quality</dt>
@@ -51,7 +59,7 @@ export default function About() {
                 <dt>AI Workflows</dt>
                 <dd>
                   Claude Code · OpenAI Codex · Cursor · ChatGPT · Gemini ·
-                  Copilot · Ollama · RAG · Tesseract OCR · Rules · Skills ·
+                  Copilot · Ollama · RAG · Embeddings／Reranking · Tesseract OCR · Rules · Skills ·
                   MCP；任務拆解、來源查證及生成結果覆核。
                 </dd>
               </div>
@@ -65,11 +73,12 @@ export default function About() {
               </li>
               <li>
                 <strong>
-                  Qualifi Level 5 Extended Diploma in Information Technology
+                  Qualifi Level 5 Extended Diploma in Information Technology（2025）
                 </strong>
               </li>
+              <li><strong>IT Coding Bootcamp — Java and Spring Boot · Venturenix Lab</strong></li>
               <li>
-                <strong>SQL for Data Science · UC Davis</strong>
+                <strong>SQL for Data Science · UC Davis（2024 年 6 月）</strong>
               </li>
               <li>
                 <strong>其他進修</strong>
