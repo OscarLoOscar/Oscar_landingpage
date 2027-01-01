@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { createServer } from "vite";
@@ -57,6 +57,7 @@ test("the portfolio provides clear routes, accurate evidence boundaries and work
     assert.doesNotMatch(markup, /數字人廣告|digital-human/);
     assert.equal((markup.match(/class="case-decisions"/g) || []).length, 2);
     assert.doesNotMatch(markup, /aaronwai\.com|JobsDB|crawl_JobsDB_v9|招聘研究 workflow|1,488|286 個候選/);
+    assert.doesNotMatch(readFileSync("assets/money-gun/hero.js", "utf8"), /aaronwai\.com|JobsDB/);
     assert.match(markup, /HKTDC 三個平台：eMP 2.0、EOP 同 MyHKTDC/);
     assert.match(markup, /Project Management/);
     assert.match(markup, /Security &amp; Domain/);

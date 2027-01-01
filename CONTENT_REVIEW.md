@@ -58,8 +58,10 @@ These IDs are internal editorial references; they are not displayed on the page.
   chatbox copy stays in CMUX_CHATBOX_COPY.md only.
 - Also at Oscar's request, the aaronwai.com migration case, the JobsDB
   Crawling System card and the recruitment research workflow card were removed
-  from Resources, and the JobsDB Crawler link was removed from README. No
-  JobsDB reference remains on the page.
+  from Resources, and the JobsDB Crawler link was removed from README. The
+  aaronwai.com card was also removed from the hero skill-card list in
+  assets/money-gun/hero.js. No aaronwai.com or JobsDB reference remains on
+  the page.
 
 ## Paragraph sequence
 
