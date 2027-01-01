@@ -48,12 +48,26 @@ These IDs are internal editorial references; they are not displayed on the page.
 | PB-09 | WhatsApp-first HK SME accounting platform | CV v3 plus private repo; ~39k LOC TypeScript/Node.js and 180 tests read from the repository on 2026-12-09; self-reported product, no customer or revenue outcome |
 | PB-10 | local-first RAG assistant | CV v3 plus public repo github.com/OscarLoOscar/ai-server; 34 pytest tests read from the repository on 2026-12-09; public reference build, not a production service |
 
+## 2027-01-01 update — AI collaboration section removed
+
+- An "AI collaboration" section was trialled between Resources and About and
+  then removed at Oscar's request: every candidate story repeated content
+  already on the page (00 the accounting platform case study, 22 the
+  aaronwai.com migration case in Resources; 04 and 08 were dropped earlier).
+- No AI collaboration section or component ships in the page. Unpublished
+  chatbox copy stays in CMUX_CHATBOX_COPY.md only.
+- Also at Oscar's request, the aaronwai.com migration case, the JobsDB
+  Crawling System card and the recruitment research workflow card were removed
+  from Resources, and the JobsDB Crawler link was removed from README. No
+  JobsDB reference remains on the page.
+
 ## Paragraph sequence
 
 Hero + CTA → scoped outcomes → solo products and public projects → teaching
 problem + three-step mechanism → curriculum + formats → professional experience →
-background → FAQ → Instagram contact CTA. Additional projects, qualifications and
-formats use native disclosures so the main reading path remains short.
+resources → background → FAQ → Instagram contact CTA. Additional projects,
+qualifications and formats use native disclosures so the main reading path
+remains short.
 
 ## Verification
 

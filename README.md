@@ -12,7 +12,7 @@
 
 - **Professional Summary** — 工程思維、轉行故事同核心能力
 - **Professional Experience** — IBM 企業級後端、Venturenix Lab 自動化與教學、InnoTrend Education 教學與獨立產品開發
-- **GitHub Highlights** — 包括一個 WhatsApp-first 香港中小企會計平台（私人 repo，約 39k LOC TypeScript／Node.js、180 個測試）、[local-first RAG assistant](https://github.com/OscarLoOscar/ai-server)（34 個 Python 測試）、[Sally-sells.com](https://sally-sells.com)、[JobsDB Crawling System](https://github.com/OscarLoOscar/crawl_JobsDB_v9) 同 [WhatsApp Chrome Extension](https://github.com/OscarLoOscar/whatsapp_call)
+- **GitHub Highlights** — 包括一個 WhatsApp-first 香港中小企會計平台（私人 repo，約 39k LOC TypeScript／Node.js、180 個測試）、[local-first RAG assistant](https://github.com/OscarLoOscar/ai-server)（34 個 Python 測試）、[Sally-sells.com](https://sally-sells.com) 同 [WhatsApp Chrome Extension](https://github.com/OscarLoOscar/whatsapp_call)
 - **AI 課程** — 為中學生、小學生同成年人而設嘅 AI 啟蒙同實用課程
 - **Tech Stack** — TypeScript、Node.js、Java、Spring Boot、Python、Django、FastAPI、SQLite、PostgreSQL、Chroma、Ollama、Docker、AWS 等
 
@@ -28,7 +28,7 @@ This site brings together:
 
 - **Professional Summary** — engineering mindset, career transition story, and core strengths
 - **Professional Experience** — enterprise backend work at IBM, automation and teaching at Venturenix Lab, and teaching plus independent product work at InnoTrend Education
-- **GitHub Highlights** — solo-built products including a WhatsApp-first Hong Kong SME accounting platform (private repo, ~39k LOC TypeScript/Node.js, 180 tests) and a [local-first RAG assistant](https://github.com/OscarLoOscar/ai-server) (34 Python tests), alongside [Sally-sells.com](https://sally-sells.com), a [JobsDB Crawling System](https://github.com/OscarLoOscar/crawl_JobsDB_v9), and a [WhatsApp Chrome Extension](https://github.com/OscarLoOscar/whatsapp_call)
+- **GitHub Highlights** — solo-built products including a WhatsApp-first Hong Kong SME accounting platform (private repo, ~39k LOC TypeScript/Node.js, 180 tests) and a [local-first RAG assistant](https://github.com/OscarLoOscar/ai-server) (34 Python tests), alongside [Sally-sells.com](https://sally-sells.com) and a [WhatsApp Chrome Extension](https://github.com/OscarLoOscar/whatsapp_call)
 - **AI Courses** — introductory and practical AI programs for secondary students, primary students, and adults
 - **Tech Stack** — TypeScript, Node.js, Java, Spring Boot, Python, Django, FastAPI, SQLite, PostgreSQL, Chroma, Ollama, Docker, AWS, and more
 
@@ -47,7 +47,6 @@ Whether you are a recruiter, collaborator, student, or parent, feel free to expl
 | LinkedIn | [linkedin.com/in/oscar-lo-71a828244](https://linkedin.com/in/oscar-lo-71a828244) |
 | Instagram · 宏業創科教育 | [instagram.com/innotrendedu](https://www.instagram.com/innotrendedu/) |
 | Sally-sells.com | [sally-sells.com](https://sally-sells.com) |
-| JobsDB Crawler | [github.com/OscarLoOscar/crawl_JobsDB_v9](https://github.com/OscarLoOscar/crawl_JobsDB_v9) |
 | WhatsApp Extension | [github.com/OscarLoOscar/whatsapp_call](https://github.com/OscarLoOscar/whatsapp_call) |
 
 ## License

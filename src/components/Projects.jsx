@@ -83,36 +83,13 @@ export function Resources() {
             </article>
           ))}
         </div>
-        <article className="migration-case" aria-labelledby="migration-heading">
-          <p className="label">Additional engineering work · Next.js · React 19 · TypeScript · SQLite</p>
-          <h3 id="migration-heading">aaronwai.com：由 WordPress 遷移到自主管理。</h3>
-          <p>將 120 篇文章、24 個頁面重建為 Next.js App Router 網站，配合本機 SQLite CMS 同媒體服務，移除執行時對 WordPress 嘅依賴。</p>
-          <dl>
-            <div><dt>內容與後台</dt><dd>文章、頁面、修訂、媒體、留言、用戶、選單與分類，連同 widgets 及設定一併管理。</dd></div>
-            <div><dt>安全強化</dt><dd>CSP／安全標頭、sanitize-html 白名單、SQLite rate limiting、上傳檔案格式驗證，以及稽核記錄與 email alerts。</dd></div>
-            <div><dt>交付與營運</dt><dd>Stripe Checkout 與 webhook 簽章驗證、SMTP／Resend、sitemap／feeds，以及 SQLite 同上傳檔案自動備份。</dd></div>
-          </dl>
-          <a className="text-link" href="https://github.com/OscarLoOscar/aaronwai" target="_blank" rel="noopener noreferrer">查看遷移專案原始碼 ↗</a>
-        </article>
         <details className="more-projects">
           <summary>更多工程專案與個人 AI 實作</summary>
           <div className="practice-grid">
             <article>
-              <p className="label">個人實作 · OpenAI Codex</p>
-              <h3>招聘研究 workflow</h3>
-              <p>指導 Codex 輔助檢視 1,488 個 JobsDB 搜尋結果摘要，再打開 286 個候選廣告深入檢視，整理 CV 配對 shortlist、來源連結同 CSV 覆核記錄。</p>
-              <p>評分由 AI 草擬，資格、來源同建議由人覆核；支援表格及來源連結可按要求提供。</p>
-            </article>
-            <article>
               <p className="label">個人實作 · Grok Bot</p>
               <h3>日常營運整理</h3>
               <p>研究、檢視來信、協助對帳、草擬週報，以及留意網站留言、登記同查詢，再將研究及營運記錄整理到 Notion。</p>
-            </article>
-            <article>
-              <p className="label">Python · PyQt5</p>
-              <h3>JobsDB Crawling System</h3>
-              <p>GUI 工具支援可重複嘅招聘研究同資料擷取。</p>
-              <a className="text-link" href="https://github.com/OscarLoOscar/crawl_JobsDB_v9" target="_blank" rel="noopener noreferrer">查看原始碼 ↗</a>
             </article>
             <article>
               <p className="label">JavaScript · Chrome Extension</p>
